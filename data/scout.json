@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updatedAt": "2026-12-13",
-  "source": "Pesquisa pública — candidatos a validar; preços históricos identificados nas notas",
+  "source": "Pesquisa pública — ofertas de referência e candidatos a validar",
   "items": [
     {
       "name": "Seladora a vácuo bivolt + 10 sacos",
@@ -86,6 +86,30 @@
       "source": "https://shopee.com.br/Escova-de-Limpeza-Autom%C3%A1tica-3-em-1-Premium-com-3-Acess%C3%B3rios-e-Suporte-Organizador-i.474399577.55263895865",
       "observedAt": null,
       "note": "Captura histórica consultada em 13/12/2026: R$65,31–117,00. Oferta atual, acessórios e estoque pendentes de confirmação."
+    },
+    {
+      "name": "Fruteira de bancada em ferro e madeira, 2 andares",
+      "cat": "Organização",
+      "price": 31.99,
+      "rating": 4.7,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/205007405/23893666658",
+      "source": "https://shopee.com.br/list/Organizador/Pia",
+      "observedAt": "2026-12-13",
+      "note": "Preço e nota exibidos na listagem de hoje; página individual consultada confirma preço de R$31,99 em captura de dois dias atrás. Confirmar variante, estoque e comissão."
+    },
+    {
+      "name": "Escorredor de louças duplo desmontável",
+      "cat": "Cozinha",
+      "price": 41.97,
+      "rating": 4.7,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/604453783/22393616613",
+      "source": "https://shopee.com.br/list/Organizador/Pia",
+      "observedAt": "2026-12-13",
+      "note": "Preço e nota da listagem de hoje; página individual confirma referência de R$41,97 em captura de três semanas atrás. Conferir disponibilidade e comissão."
     }
   ]
 }

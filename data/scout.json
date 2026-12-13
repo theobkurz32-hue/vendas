@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updatedAt": "2026-12-13",
-  "source": "Pesquisa pública — Shopee Brasil; preço de referência, não oferta garantida",
+  "source": "Pesquisa pública — candidatos a validar; preços históricos identificados nas notas",
   "items": [
     {
       "name": "Seladora a vácuo bivolt + 10 sacos",
@@ -50,6 +50,42 @@
       "source": "https://shopee.com.br/list/Rolo%20Adesivo/Tira%20Pelos",
       "observedAt": "2026-12-13",
       "note": "Dados da listagem; página individual não confirmada. Baixo ticket, testar comissão."
+    },
+    {
+      "name": "Suporte adesivo de pia com bandeja removível",
+      "cat": "Organização",
+      "price": 22.49,
+      "rating": null,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/1362287645/54519731386",
+      "source": "https://shopee.com.br/Suporte-Organizador-de-Pia-Cozinha-Sem-Furo-Prateleira-Adesiva-Escorredor-com-Bandeja-Remov%C3%ADvel-AE-i.1362287645.54519731386",
+      "observedAt": null,
+      "note": "Página consultada em 13/12/2026, captura do mês anterior: R$22,49–40,99. Preço e disponibilidade atuais não verificados. Nota da loja não é nota do produto."
+    },
+    {
+      "name": "Kit lavanderia Linha Flow 4 peças",
+      "cat": "Organização",
+      "price": 123.41,
+      "rating": null,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/328680015/47406272357",
+      "source": "https://shopee.com.br/Kit-Lavanderia-Organizador-Multiuso-Borrifador-Escova-de-Limpeza-Ou-4-Pe%C3%A7as-Linha-Flow-i.328680015.47406272357",
+      "observedAt": null,
+      "note": "Captura histórica consultada em 13/12/2026: R$123,41 no Pix ou R$129,90 em outros métodos. Confirmar variante, preço e estoque."
+    },
+    {
+      "name": "Escova de limpeza automática 3 em 1",
+      "cat": "Limpeza",
+      "price": 65.31,
+      "rating": null,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/474399577/55263895865",
+      "source": "https://shopee.com.br/Escova-de-Limpeza-Autom%C3%A1tica-3-em-1-Premium-com-3-Acess%C3%B3rios-e-Suporte-Organizador-i.474399577.55263895865",
+      "observedAt": null,
+      "note": "Captura histórica consultada em 13/12/2026: R$65,31–117,00. Oferta atual, acessórios e estoque pendentes de confirmação."
     }
   ]
 }

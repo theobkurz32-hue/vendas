@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: omega-studio-ia
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: node --check server.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OMEGA_STUDIO_PASSWORD
+        sync: false
+      - key: OMEGA_DAILY_REQUESTS
+        value: '5'

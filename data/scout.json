@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-13",
+  "source": "Pesquisa pública — Shopee Brasil; preço de referência, não oferta garantida",
+  "items": [
+    {
+      "name": "Seladora a vácuo bivolt + 10 sacos",
+      "cat": "Cozinha",
+      "price": 37.99,
+      "rating": 4.7,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/1630772794/58204693532",
+      "source": "https://shopee.com.br/list/Seladora%20a%20V%C3%A1cuo",
+      "observedAt": "2026-12-13",
+      "note": "Faixa exibida R$37,99–123,99; verificar variante, voltagem e qualidade da vedação."
+    },
+    {
+      "name": "Porta-temperos giratório 6/9/12 potes",
+      "cat": "Cozinha",
+      "price": 29.9,
+      "rating": 4.9,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/1490258353/54206497779",
+      "source": "https://shopee.com.br/list/Porta%20Temperos/Girat%C3%B3rio",
+      "observedAt": "2026-12-13",
+      "note": "Preço promocional observado; conferir número de potes e preço atual."
+    },
+    {
+      "name": "Kit organizadores de geladeira 3,8 L",
+      "cat": "Organização",
+      "price": 60,
+      "rating": 4.9,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/344517208/23494061272",
+      "source": "https://shopee.com.br/search?keyword=kit+organizador+de+geladeira",
+      "observedAt": "2026-12-13",
+      "note": "Preço direto observado em captura anterior; confirmar kit de 2 ou 4 peças. Nota da listagem."
+    },
+    {
+      "name": "Rolo lavável reutilizável tira-pelos",
+      "cat": "Limpeza",
+      "price": 16.97,
+      "rating": 4.8,
+      "sales": null,
+      "rate": null,
+      "url": "https://shopee.com.br/product/1556592577/44478914100",
+      "source": "https://shopee.com.br/list/Rolo%20Adesivo/Tira%20Pelos",
+      "observedAt": "2026-12-13",
+      "note": "Dados da listagem; página individual não confirmada. Baixo ticket, testar comissão."
+    }
+  ]
+}
